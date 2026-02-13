@@ -1,0 +1,6 @@
+URL de la imagen Docker en Docker hub.
+https://hub.docker.com/repository/docker/rominaguevara/todo-app-rg/general
+
+
+URL de la aplicación desplegada en la nube.
+https://todo-app-route-rmguevara-dev.apps.rm2.thpm.p1.openshiftapps.com
